@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-08-22T10:15:22Z",
+  "hostname": "WIN-LAB",
+  "username": "testuser",
+  "event_id": 1,
+  "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "parent_image": "C:\\Windows\\System32\\cmd.exe",
+  "command_line": "powershell.exe -ExecutionPolicy Bypass -Command whoami"
+}
